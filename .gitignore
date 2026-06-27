@@ -1,0 +1,14 @@
+# React
+**/node_modules/
+
+# Spring Boot
+**/target/
+
+# Java
+**/application.properties
+
+# VS Code
+.vscode/
+
+# Logs
+*.log

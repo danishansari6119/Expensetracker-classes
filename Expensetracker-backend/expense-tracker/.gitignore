@@ -1,0 +1,14 @@
+# Ignore application.properties files
+**/application.properties
+
+# Maven build folder
+**/target/
+
+# Node modules
+**/node_modules/
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
